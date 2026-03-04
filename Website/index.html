@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steam Forge SMP</title>
+  <meta name="description" content="A Create-powered industrial SMP where teams build empires and declare wars." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home" aria-label="Steam Forge SMP">
+        <span class="brand-icon" aria-hidden="true">⚙</span>
+        <span class="brand-name">Steam Forge SMP</span>
+      </a>
+
+      <nav class="nav" aria-label="Sections">
+        <a class="nav-link active" href="#home" data-tab="home">Home</a>
+        <a class="nav-link" href="#play" data-tab="play">Play</a>
+        <a class="nav-link" href="#modpack" data-tab="modpack">Modpack</a>
+        <a class="nav-link" href="#donate" data-tab="donate">Donate</a>
+        <a class="nav-link" href="#support" data-tab="support">Support</a>
+        <a class="nav-link" href="#rules" data-tab="rules">Rules</a>
+      </nav>
+
+      <div class="topbar-cta">
+        <a class="btn btn-secondary" href="https://discord.gg/" target="_blank" rel="noreferrer">
+          Discord
+        </a>
+        <a class="btn btn-primary" href="#play">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section id="home" class="section hero" data-section="home">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="pill">Create • Empires • Wars</div>
+          <h1>Build industry. Lead an empire. Prepare for war.</h1>
+          <p class="lead">
+            Steam Forge SMP is a Create-powered survival world where teams industrialise, form alliances,
+            and declare time-limited wars — designed to be competitive without constant grief.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://discord.gg/GZUFTCUFcb" target="_blank" rel="noreferrer">Join Discord</a>
+            <a class="btn btn-secondary" href="#modpack">Download Modpack</a>
+            <a class="btn btn-ghost" href="#rules">Read Rules</a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-k">Version</div>
+              <div class="stat-v">Forge • 1.20.1</div>
+            </div>
+            <div class="stat">
+              <div class="stat-k">Style</div>
+              <div class="stat-v">Industrial PvP</div>
+            </div>
+            <div class="stat">
+              <div class="stat-k">Events</div>
+              <div class="stat-v">Organised wars</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card card-elevated">
+            <div class="card-title">Server details</div>
+
+            <div class="row">
+              <div>
+                <div class="label">Server IP</div>
+                <div class="mono" id="ip">play.steamforge.org</div>
+              </div>
+              <button class="btn btn-secondary btn-small" id="copyIp" type="button">Copy</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="grid-2">
+              <div class="mini-card">
+                <div class="label">Support</div>
+                <div class="muted">Tickets in Discord</div>
+              </div>
+              <div class="mini-card">
+                <div class="label">Donations</div>
+                <div class="muted">PayPal (optional)</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="row row-wrap">
+              <a class="btn btn-primary btn-small" href="https://discord.gg/8u3bSQCRaf" target="_blank" rel="noreferrer">Open Ticket</a>
+
+              <!-- Donate button (opens popup) -->
+              <a class="btn btn-secondary btn-small" href="https://paypal.me/ForgeSteamSMP"
+                 target="_blank" rel="noreferrer" data-donate="1">
+                Donate
+              </a>
+
+              <a class="btn btn-ghost btn-small" href="#play">How to join</a>
+            </div>
+
+            <p class="tiny muted">
+              No pay-to-win. Donations help cover hosting and improvements.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLAY -->
+    <section id="play" class="section" data-section="play">
+      <div class="section-head">
+        <h2>How to join</h2>
+        <p class="muted">Three steps. Fast setup. You’ll be playing in minutes.</p>
+      </div>
+
+      <div class="cards-3">
+        <div class="card">
+          <div class="step">01</div>
+          <h3>Install a launcher</h3>
+          <p class="muted">CurseForge, Modrinth App, or Prism.</p>
+        </div>
+        <div class="card">
+          <div class="step">02</div>
+          <h3>Install the modpack</h3>
+          <p class="muted">Choose your launcher in the Modpack section.</p>
+        </div>
+        <div class="card">
+          <div class="step">03</div>
+          <h3>Join & claim land</h3>
+          <p class="muted">Build safely, then opt into war through declarations and events.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODPACK -->
+    <section id="modpack" class="section" data-section="modpack">
+      <div class="section-head">
+        <h2>Modpack</h2>
+        <p class="muted">Choose your launcher. Fast setup.</p>
+      </div>
+
+      <div class="cards-2">
+        <div class="card">
+          <h3>Pick your launcher</h3>
+          <p class="muted">Use the button for your launcher. If you get stuck, open a ticket in Discord.</p>
+
+          <div class="launcher-buttons">
+            <a class="btn btn-primary btn-launcher"
+               href="https://www.curseforge.com/minecraft/modpacks/YOUR_PACK"
+               target="_blank" rel="noreferrer">
+              CurseForge
+            </a>
+
+            <a class="btn btn-secondary btn-launcher"
+               href="https://modrinth.com/modpack/YOUR_PACK"
+               target="_blank" rel="noreferrer">
+              Modrinth
+            </a>
+
+            <a class="btn btn-secondary btn-launcher"
+               href="/downloads/steam-forge-smp.mrpack">
+              Prism
+            </a>
+          </div>
+
+          <div class="divider"></div>
+
+          <p class="tiny muted">Manual install (backup)</p>
+          <a class="btn btn-ghost btn-small" href="/downloads/steam-forge-smp-modpack.zip">
+            Download ZIP
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>Install (recommended)</h3>
+          <ol class="muted list">
+            <li>Install your launcher (CurseForge / Modrinth App / Prism)</li>
+            <li>Open the pack link or import the file</li>
+            <li>Launch once to generate configs</li>
+            <li>Join using the server IP</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- DONATE -->
+    <section id="donate" class="section" data-section="donate">
+      <div class="section-head">
+        <h2>Donate</h2>
+        <p class="muted">Optional support. Helps keep the server running.</p>
+      </div>
+
+      <div class="cards-2">
+        <div class="card">
+          <h3>PayPal donations</h3>
+          <p class="muted">
+            Donations are optional and never required to play. We don’t sell pay-to-win advantages.
+          </p>
+
+          <!-- Donate button (opens popup) -->
+          <a class="btn btn-accent" href="https://paypal.me/ForgeSteamSMP"
+             target="_blank" rel="noreferrer" data-donate="1">
+            Donate via PayPal
+          </a>
+
+          <p class="tiny muted">Optional: add your Minecraft username in the PayPal note.</p>
+        </div>
+
+        <div class="card">
+          <h3>Where it goes</h3>
+          <ul class="muted list">
+            <li>Hosting, backups, and DDoS protection</li>
+            <li>Performance tooling and improvements</li>
+            <li>Event prizes (cosmetic / non-P2W)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section id="support" class="section" data-section="support">
+      <div class="section-head">
+        <h2>Support</h2>
+        <p class="muted">Tickets are handled through Discord for fast replies and logs.</p>
+      </div>
+
+      <div class="card card-wide">
+        <div class="support-row">
+          <div>
+            <h3>Open a support ticket</h3>
+            <p class="muted">Bug reports, modpack issues, player reports, ban appeals.</p>
+          </div>
+          <a class="btn btn-primary" href="https://discord.gg/8u3bSQCRaf" target="_blank" rel="noreferrer">
+            Open ticket
+          </a>
+        </div>
+        <div class="divider"></div>
+        <p class="tiny muted">
+          Tip: include your Minecraft username, screenshots, and what you were doing when the issue happened.
+        </p>
+      </div>
+    </section>
+
+    <!-- RULES -->
+<section id="rules" class="section" data-section="rules">
+  <div class="section-head">
+    <h2>Server Rules</h2>
+    <p class="muted">Simple rules to keep the server fair and enjoyable for everyone.</p>
+  </div>
+
+  <div class="cards-3">
+
+    <div class="card">
+      <h3>Chat Rules</h3>
+      <ul class="muted list">
+        <li>No discrimination, hate speech, or harassment.</li>
+        <li>No spam or excessive messages.</li>
+        <li>No self-advertising without permission.</li>
+        <li>No NSFW or inappropriate content.</li>
+        <li>No threats, doxing, or sharing personal information.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Gameplay Rules</h3>
+      <ul class="muted list">
+        <li>No exploiting bugs, glitches, or unintended mechanics.</li>
+        <li>Report bugs to staff immediately.</li>
+        <li>No alternate accounts without permission.</li>
+        <li>No cheat clients or unfair modifications.</li>
+        <li>Only mods included in the official modpack are allowed.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Nation Rules</h3>
+      <ul class="muted list">
+        <li>Creating a nation requires active participation.</li>
+        <li>Leaders are responsible for their members.</li>
+        <li>No insiding or assisting banned players.</li>
+        <li>Faction merges or deletions require staff approval.</li>
+        <li>Large-scale rule breaking may result in faction-wide bans.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="card card-wide">
+    <h3>Staff Authority</h3>
+    <ul class="muted list">
+      <li>Staff may mute or ban players when necessary.</li>
+      <li>Always follow staff instructions.</li>
+      <li>You may request another staff member to review a ticket.</li>
+      <li>Report any staff abuse through a support ticket.</li>
+    </ul>
+
+    <p class="tiny muted">
+      Use common sense while playing. If something seems unfair or disruptive, it likely isn't allowed.
+      Rules may change over time and updates will be announced.
+    </p>
+  </div>
+
+</section>
+
+  <!-- Donate confirmation modal -->
+  <div class="modal" id="donateModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="1"></div>
+
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
+      <div class="modal-head">
+        <h3 id="donateTitle">Are you sure you want to donate?</h3>
+        <button class="modal-x" type="button" aria-label="Close" data-close="1">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <ul class="modal-list">
+          <li><strong>Donations are non-refundable.</strong></li>
+          <li>They do <strong>not</strong> give you an unfair advantage.</li>
+          <li>
+            Any issues can be resolved in Discord or by contacting
+            <a class="modal-link" href="mailto:Forge.Steam.SMP@outlook.com?subject=Steam%20Forge%20SMP%20Donation%20Issue">Forge.Steam.SMP@outlook.com</a>.
+          </li>
+        </ul>
+
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-close="1">Cancel</button>
+          <a class="btn btn-accent" id="donateContinue" href="https://paypal.me/ForgeSteamSMP" target="_blank" rel="noreferrer">
+            Continue with donation
+          </a>
+        </div>
+
+        <p class="tiny muted">By continuing, you confirm you understand the points above.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ===== Copy IP =====
+    const copyBtn = document.getElementById("copyIp");
+    const ipEl = document.getElementById("ip");
+
+    copyBtn?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(ipEl.textContent.trim());
+        const old = copyBtn.textContent;
+        copyBtn.textContent = "Copied";
+        setTimeout(() => (copyBtn.textContent = old), 1100);
+      } catch {
+        alert("Copy failed — manually copy: " + ipEl.textContent.trim());
+      }
+    });
+
+    // ===== Footer year =====
+    const yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // ===== Smooth scroll for nav (accounts for sticky header) =====
+    const header = document.querySelector(".topbar");
+    const headerOffset = () => (header?.offsetHeight ?? 0) + 12;
+
+    document.querySelectorAll('.nav-link[href^="#"]').forEach(link => {
+      link.addEventListener("click", (e) => {
+        const id = link.getAttribute("href");
+        const el = document.querySelector(id);
+        if (!el) return;
+
+        e.preventDefault();
+        const y = el.getBoundingClientRect().top + window.scrollY - headerOffset();
+        window.scrollTo({ top: y, behavior: "smooth" });
+        history.replaceState(null, "", id);
+      });
+    });
+
+    // ===== Stable scrollspy (no flicker) =====
+    const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+    const sections = Array.from(document.querySelectorAll("[data-section]"));
+
+    function setActive(key) {
+      navLinks.forEach(l => l.classList.toggle("active", l.dataset.tab === key));
+    }
+
+    function getActiveSection() {
+      const probeY = window.scrollY + headerOffset();
+      let active = sections[0]?.dataset.section ?? "home";
+
+      for (const s of sections) {
+        if (s.offsetTop <= probeY) active = s.dataset.section;
+        else break;
+      }
+
+      const nearBottom = window.innerHeight + window.scrollY >= document.body.scrollHeight - 2;
+      if (nearBottom) active = sections[sections.length - 1]?.dataset.section ?? active;
+
+      return active;
+    }
+
+    let ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        setActive(getActiveSection());
+        ticking = false;
+      });
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    window.addEventListener("load", onScroll);
+    onScroll();
+
+    // ===== Copy Email fallback =====
+    document.getElementById("copyEmail")?.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("Forge.Steam.SMP@outlook.com");
+        const btn = document.getElementById("copyEmail");
+        const old = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(() => (btn.textContent = old), 1100);
+      } catch {
+        alert("Copy failed — email is: Forge.Steam.SMP@outlook.com");
+      }
+    });
+
+    // ===== Donate confirmation modal =====
+    const donateModal = document.getElementById("donateModal");
+    const donateContinue = document.getElementById("donateContinue");
+
+    function openDonateModal(url) {
+      // always send to paypal.me (but keep it flexible)
+      donateContinue.href = url;
+
+      donateModal.classList.add("open");
+      donateModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeDonateModal() {
+      donateModal.classList.remove("open");
+      donateModal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+    }
+
+    // Intercept clicks on any donate button
+    document.querySelectorAll('[data-donate="1"]').forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        openDonateModal(a.href);
+      });
+    });
+
+    // Close handlers (X, backdrop, cancel)
+    donateModal.addEventListener("click", (e) => {
+      if (e.target?.dataset?.close === "1") closeDonateModal();
+    });
+
+    // Escape key closes
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && donateModal.classList.contains("open")) closeDonateModal();
+    });
+  </script>
+</body>
+</html>
